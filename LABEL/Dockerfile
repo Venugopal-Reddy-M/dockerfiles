@@ -5,3 +5,4 @@ TRAINER = "joindevops" \
 PROJECT = "Roboshop" \
 VERSION = "1.0" \
 DURATION = "2 hours" \
+
